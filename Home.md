@@ -1,54 +1,29 @@
 # Tetrominos
 ## Shapes and Colors
 There are 7 tetrominos of various shapes and colors.  Shapes are labeled according to the letter in the Latin alphabet to which they most closely resemble.  Colors are based on historical assignments.
-•	Cyan I
-•	Yellow O
-•	Purple T
-•	Green S
-•	Red Z
-•	Blue J
-•	Orange L
-
-Starting Positions
-•	The I and O spawn in the middle columns
-•	The rest spawn in the left-middle columns
-•	The tetrominoes spawn horizontally and with their flat side pointed down.
-•	Tetrominos in their starting positions have their bottoms aligned to the second row
-
-Yellow O starting position:
- 
-
-Red Z starting position:
- 
-
-Blue J starting position:
- 
-
-Orange L starting position:
- 
-
-Green S starting position:
- 
-
-Purple T starting position:
- 
-Cyan I starting position:
- 
-Gameplay
+* Cyan I
+* Yellow O
+* Purple T
+* Green S
+* Red Z
+* Blue J
+* Orange L
+## Starting Positions
+* The I and O spawn in the middle columns
+* The rest spawn in the left-middle columns
+* The tetrominoes spawn horizontally and with their flat side pointed down.
+* Tetrominos in their starting positions have their bottoms aligned to the second row 
+# Gameplay
 The playfield is initially empty when the game starts and fills up as the game progresses and lines are not cleared.  Eventually, when enough lines are not cleared, the player tops out.  To prevent topping out, the player may drop pieces, rotate pieces, or shift pieces, as well as use various gameplay mechanics, in an attempt to create a strategy that clears more lines.
-
-Playfield
+## Playfield
 The playfield is 10 cells wide and at least 22 cells tall, where rows above 20 are hidden or obstructed by the field frame.  These rows are known as the vanish zone.
-
-Clearing Lines
+## Clearing Lines
 One line is cleared when every cell in the same set of contiguous horizontal cells in the grid is filled with a part of a tetromino.
-
-Loss Condition
+## Loss Condition
 As the game progresses, a player will eventually tops out, or lose the game.  A top out can happen in any of the following ways: 
-•	Block out - a piece is spawned overlapping at least one block in the playfield
-•	Lock out - a piece locks when it is entirely in the vanish zone above the ceiling
-
-Drop Behaviors
+* Block out - a piece is spawned overlapping at least one block in the playfield
+* Lock out - a piece locks when it is entirely in the vanish zone above the ceiling
+## Drop Behaviors
 Drop refers to downward motion of each tetromino.  The downward motion is continuous.  Gravity can be thought of as an automatic drop. It moves a tetromino downward into the playfield at a regular rate, which may change depending on the difficulty level.  Gravity is expressed in unit G, where 1G = 1 cell per frame, and 0.1G = 1 cell per 10 frames.  A frame is the amount of time that must elapse before a piece moves between blocks.
 
 There are two primary drop behaviors:
