@@ -102,53 +102,55 @@ For example, a tetris with all four lines of a silver square is worth 25 points 
 
 ## Levels
 A level is synonymous for level of difficulty.  The level of difficulty is determined by the score.  This is the only way to level up.  Difficulty is determined by the speed at which a piece drops to its next position (gravity).  Gravity should change as a logarithmic function of the score.  This means that as a player approaches a next level, the gravity is already changing before the next level is actually reached.
-Game Modes
 
+# Game Modes
 The game modes are:
 * Marathon – game continues indefinitely (or until only one player remains in multiplayer)
 * Ultra – a race to 150 lines
 * Sprint – a three minute countdown
 
-Branding and Artwork
+# Branding and Artwork
 * The game must use a variant of Roger Dean's Tetris logo.
 * Game must include a song called Korobeiniki.
 * Game should include the songs Katjusha, or Kalinka.
 * New Tetris OST: http://downloads.khinsider.com/game-soundtracks/album/tetris-the-new-nintendo-64-rip-
 
-Extra Credit
-•	Death game mode with immediate lock
-•	Multiplayer mode in a P2P sense without a central server
-•	Garbage build up against multiple players
-o	Directed – each player can choose the recipient of his or her garbage by using the left and right C buttons
-o	Hot potato – one player is outlined in red and receives all garbage. When this player completes a line the hot potato moves to a random player (which could be the same one)
-•	Addition of alternative polyominos
-•	Spin moves (also known as twists)
-•	Minimum 4k graphics. Rivaling even Skyrim mods.
-Technology Choices
-•	Platform: Windows desktop
-•	Programming language: C# using .NET Framework 4.5.2
-•	Graphics back-end: OpenGL (using OpenTK)
-•	UI toolkit: WPF + XAML
-•	IDE: Your choice, as long as it can work with Visual Studio projects, compile and debug C# code
-•	VCS: Git (either through the command line or integrated into your IDE, your choice)
-Terminology
-Tetromino
+# Extra Credit
+* Death game mode with immediate lock
+* Multiplayer mode in a P2P sense without a central server
+* Garbage build up against multiple players
+** Directed – each player can choose the recipient of his or her garbage by using the left and right C buttons
+** Hot potato – one player is outlined in red and receives all garbage. When this player completes a line the hot potato moves to a random player (which could be the same one)
+* Addition of alternative polyominos
+* Spin moves (also known as twists)
+* Minimum 4k graphics. Rivaling even Skyrim mods.
+
+# Technology Choices
+Platform: Windows desktop
+Programming language: C# using .NET Framework 4.5.2
+Graphics back-end: OpenGL (using OpenTK)
+UI toolkit: WPF + XAML
+IDE: Your choice, as long as it can work with Visual Studio projects, compile and debug C# code
+VCS: Git (either through the command line or integrated into your IDE, your choice)
+
+# Terminology
+## Tetromino
 A tetromino is a polyomino made of four square blocks.  Tetrominos come in seven shapes, all of which can be rotated and then dropped.  The seven one-sided tetrominoes are I, O, T, S, Z, J, and L.  The spelling "tetromino" is standard among mathematicians.
 
-Polyomino
+## Polyomino
 A polyomino is a piece made of two or more square blocks, where all blocks are connected through full coincident edges.
-	A free polyomino is one that may be translated (moved about), rotated, or reflected.
-	A one-sided polyomino is one that may be translated or rotated.
-	A fixed polyomino can only be translated.
+* A free polyomino is one that may be translated (moved about), rotated, or reflected.
+* A one-sided polyomino is one that may be translated or rotated.
+* A fixed polyomino can only be translated.
 
 Polyominoes come in several sizes:
-	2 blocks make a domino
-	3 blocks make a tromino
-	4 blocks make a tetromino
-	5 blocks make a pentomino
+* 2 blocks make a domino
+* 3 blocks make a tromino
+* 4 blocks make a tetromino
+* 5 blocks make a pentomino
 
 Polyominoes are often named by a Latin letter that resembles the shape of the polyomino. For instance, an "I" has all its blocks in a straight line, and a "T" consists of an "I" tromino with one or more blocks in a straight line connected to one side of the center of the "I".
 
-References
-•	Tetris Guideline: http://tetris.wikia.com/wiki/Tetris_Guideline
-•	The New Tetris: http://tetris.wikia.com/wiki/The_New_Tetris
+# References
+* Tetris Guideline: http://tetris.wikia.com/wiki/Tetris_Guideline
+* The New Tetris: http://tetris.wikia.com/wiki/The_New_Tetris
