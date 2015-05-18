@@ -1,5 +1,5 @@
-Tetrominos
-Shapes and Colors
+# Tetrominos
+## Shapes and Colors
 There are 7 tetrominos of various shapes and colors.  Shapes are labeled according to the letter in the Latin alphabet to which they most closely resemble.  Colors are based on historical assignments.
 •	Cyan I
 •	Yellow O
