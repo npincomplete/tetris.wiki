@@ -8,6 +8,7 @@ There are 7 tetrominos of various shapes and colors.  Shapes are labeled accordi
 * Red Z
 * Blue J
 * Orange L
+
 ## Starting Positions
 * The I and O spawn in the middle columns
 * The rest spawn in the left-middle columns
