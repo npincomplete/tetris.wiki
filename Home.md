@@ -126,12 +126,12 @@ The game modes are:
 * Minimum 4k graphics. Rivaling even Skyrim mods.
 
 # Technology Choices
-Platform: Windows desktop
-Programming language: C# using .NET Framework 4.5.2
-Graphics back-end: OpenGL (using OpenTK)
-UI toolkit: WPF + XAML
-IDE: Your choice, as long as it can work with Visual Studio projects, compile and debug C# code
-VCS: Git (either through the command line or integrated into your IDE, your choice)
+* Platform: Windows desktop
+* Programming language: C# using .NET Framework 4.5.2
+* Graphics back-end: OpenGL (using OpenTK)
+* UI toolkit: WPF + XAML
+* IDE: Your choice, as long as it can work with Visual Studio projects, compile and debug C# code
+* VCS: Git (either through the command line or integrated into your IDE, your choice)
 
 # Terminology
 ## Tetromino
