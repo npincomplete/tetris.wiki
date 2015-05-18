@@ -45,6 +45,8 @@ All tetrominoes spawn in 2 usually hidden rows at the top of the playfield. They
 
 Once a tetromino lands, it does not lock until the lock delay expires. The lock delay behavior resets whenever the tetromino is moved or rotated.
 
+![SRS Example](http://vignette1.wikia.nocookie.net/tetrisconcept/images/3/3d/SRS-pieces.png/revision/latest?cb=20060626173148)
+
 ## Shifting Pieces
 The game will shift the falling piece sideways, wait, and then shift it repeatedly if the player continues to hold the key.  Delayed Auto Shift refers to the behavior of most falling block puzzle games when the player holds the left or right key.
 
