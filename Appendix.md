@@ -15,9 +15,3 @@ Polyominoes come in several sizes:
 * 5 blocks make a pentomino
 
 Polyominoes are often named by a Latin letter that resembles the shape of the polyomino. For instance, an "I" has all its blocks in a straight line, and a "T" consists of an "I" tromino with one or more blocks in a straight line connected to one side of the center of the "I".
-
-# References
-* Tetris Guideline: http://tetris.wikia.com/wiki/Tetris_Guideline
-* The New Tetris: http://tetris.wikia.com/wiki/The_New_Tetris
-* Lost in Time, The New Tetris: http://www.geekade.com/lost-in-time/2015/4/3/lost-in-time-the-new-tetris
-* The New Tetris Gameplay: https://www.youtube.com/watch?v=ik6pFldQZ3g
