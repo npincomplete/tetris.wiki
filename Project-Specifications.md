@@ -134,3 +134,9 @@ The game modes are:
 * UI toolkit: WPF + XAML
 * IDE: Your choice, as long as it can work with Visual Studio projects, compile and debug C# code
 * VCS: Git (either through the command line or integrated into your IDE, your choice)
+
+# References
+* Tetris Guideline: http://tetris.wikia.com/wiki/Tetris_Guideline
+* The New Tetris: http://tetris.wikia.com/wiki/The_New_Tetris
+* Lost in Time, The New Tetris: http://www.geekade.com/lost-in-time/2015/4/3/lost-in-time-the-new-tetris
+* The New Tetris Gameplay: https://www.youtube.com/watch?v=ik6pFldQZ3g
