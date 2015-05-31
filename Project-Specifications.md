@@ -39,6 +39,8 @@ There are two primary drop behaviors:
 Pieces dropped with a soft drop are not dropped immediately.  This means that the sole purpose of doing a soft drop is to temporarily increase gravity.  Pieces dropped with a hard drop are locked immediately.
 
 ## Piece Rotation
+Pieces may rotate in a clockwise or counterclockwise direction.
+
 All tetrominoes exist inside a bounding square and rotate about the center of this square unless obstructed. Tetrominoes of width 3 (J, L, S, T, Z) are placed in the top two rows of the bounding square and (for J, L, and T) with the flat side down. I is placed in the top middle row.
 
 All tetrominoes spawn in 2 usually hidden rows at the top of the playfield. They are placed in the center of these rows, rounding to the left.
